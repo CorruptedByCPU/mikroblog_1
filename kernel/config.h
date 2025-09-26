@@ -1,0 +1,1 @@
+#define	kprintf	kernel_console_print
