@@ -1,4 +1,12 @@
-Powrót do strony głównej > [Programowanie systemowe procesorów z rodziny x86-64](https://4programmers.net/Forum/Hardware_Software/376880-programowanie_systemowe_procesorow_z_rodziny_x86_64).
+Powrót do tematu na forum > [Programowanie systemowe procesorów z rodziny x86-64](https://4programmers.net/Forum/Hardware_Software/376880-programowanie_systemowe_procesorow_z_rodziny_x86_64).
+
+# Menu
+
+1. [Środowisko produkcyjne.](https://4programmers.net/Mikroblogi/View/147178)
+2. Framebuffer, czcionka, konsola oraz kprintf.
+
+---
+---
 
 W tym wpisie prześledzimy krok po kroku implementację prostej konsoli.
 
@@ -720,3 +728,5 @@ kprintf( "Binary: %b\nDecimal: %u\nPointer: %p of `kprintf`.", 186, 0x10, &kerne
 ```
 
 ![4p-kprintf](https://blackdev.org/shot/4p-kprintf.png)
+
+Repozytorium: https://github.com/CorruptedByCPU/mikroblog_1
