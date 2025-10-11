@@ -126,6 +126,10 @@ void kernel_console_print( const char *string, ... ) {
 						// done
 						continue;
 					}
+
+					// unrecognized
+					default:
+						kernel_console_char( STD_ASCII_PERCENT );
 				}
 			}
 
