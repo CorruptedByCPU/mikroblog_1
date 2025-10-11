@@ -172,6 +172,9 @@ void kernel_console_value( uint64_t value, uint8_t base ) {
 		value /= base;
 	};
 
+	// show at least ZERO
+	if( ! d ) d++;
+				
 	// display generated digits from value
 	while( d ) kernel_console_char( digits[ --d ] );
 }
