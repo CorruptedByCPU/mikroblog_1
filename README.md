@@ -707,6 +707,10 @@ case '%': {
 			// done
 			continue;
 		}
+
+		// unrecognized
+		default:
+			kernel_console_char( STD_ASCII_PERCENT );
 	}
 }
 ```
