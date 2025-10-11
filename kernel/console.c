@@ -43,7 +43,7 @@ void kernel_console_cursor( void ) {
 	uint8_t *source = (uint8_t *) ((uintptr_t) kernel_framebuffer_base_address_pixel + (KERNEL_CONSOLE_FONT_HEIGHT_pixel * kernel_framebuffer_pitch_byte));
 
 	// size of `kernel_console_height_char` in Bytes
-	uint64_t size_byte = kernel_framebuffer_pitch_byte * kernel_console_height_char * KERNEL_CONSOLE_FONT_HEIGHT_pixel;
+	uint64_t size_byte = kernel_framebuffer_pitch_byte * (kernel_console_height_char - 1) * KERNEL_CONSOLE_FONT_HEIGHT_pixel;
 
 	// copy
 	for( uint64_t i = 0; i < size_byte; i++ ) *target++ = *source++;
