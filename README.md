@@ -412,7 +412,7 @@ Ilość linii do skopiowania (zawsze o jedną mniej, pierwsza poprostu znika).
 <sub>Plik: `kernel/console.c`, funkcja `kernel_console_cursor`</sub>
 ```c
 // size of `kernel_console_height_char` in Bytes
-uint64_t size_byte = kernel_framebuffer_pitch_byte * kernel_console_height_char * KERNEL_CONSOLE_FONT_HEIGHT_pixel;
+uint64_t size_byte = kernel_framebuffer_pitch_byte * (kernel_console_height_char - 1) * KERNEL_CONSOLE_FONT_HEIGHT_pixel;
 ```
 
 Kopiujemy bajt po bajcie (najwolniejszy sposób). Pamiętaj, ilość pikseli <sup>(pixel * 32bpp)</sup> nie musi być równa ilości bajtów na linię. Choć często się pojawia, jeśli weźmiemy po wzgląd tylko rozdzielczości typu np. **HD**.
